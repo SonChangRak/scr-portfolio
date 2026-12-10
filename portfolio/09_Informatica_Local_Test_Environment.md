@@ -19,8 +19,6 @@ Informatica 제품은 OS 패키지와 실행 계정뿐 아니라 Repository DB, 
 
 ![PowerCenter·Oracle DB와 IDMC Secure Agent의 로컬 Docker 환경](../assets/diagrams/informatica-docker-environment.png)
 
-[draw.io 편집 원본](../assets/diagrams/portfolio-architecture.drawio)
-
 Oracle DB와 PowerCenter는 별도 Compose 프로젝트이며, Secure Agent도 독립된 프로젝트로 관리합니다. 그림의 Oracle DB 연결은 PowerCenter 환경의 연결이며, Secure Agent의 원본 DB 연결 시험을 의미하지 않습니다.
 
 ## PowerCenter에서 맡았던 일

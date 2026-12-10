@@ -19,8 +19,6 @@
 
 ![GitLab Runner와 원격 서버의 Registry 배포 흐름](../assets/diagrams/gitlab-container-deployment.png)
 
-[draw.io 편집 원본](../assets/diagrams/portfolio-architecture.drawio)
-
 이미지 빌드는 GitLab Runner 내부가 아니라 SSH로 연결한 원격 서버에서 수행합니다. Registry 경로는 수동 시작 Job 이후 `needs`로 빌드·실행을 연결한 구성입니다.
 
 ## 파일별 책임

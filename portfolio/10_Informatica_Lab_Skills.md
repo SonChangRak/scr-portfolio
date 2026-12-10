@@ -26,8 +26,6 @@
 
 ![Oracle 원천부터 PowerCenter·DQ 처리와 EDC 메타데이터 확인까지](../assets/diagrams/informatica-lab-data-lineage.png)
 
-[draw.io 편집 원본](../assets/diagrams/portfolio-architecture.drawio)
-
 실선은 실습 데이터 처리 흐름, 점선은 메타데이터 수집 경로입니다. EDC를 데이터 적재 엔진으로 설명하지 않습니다.
 
 ## 맡았던 일

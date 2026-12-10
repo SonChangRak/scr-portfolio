@@ -19,8 +19,6 @@ Snowflake 자원마다 설정을 새로 작성하면 이름·태그·환경 입�
 
 ![OpenTofu 변경 계획과 GitLab state 관리 구성](../assets/diagrams/snowflake-opentofu-architecture.png)
 
-[draw.io 편집 원본](../assets/diagrams/portfolio-architecture.drawio)
-
 OpenTofu가 GitLab에서 state를 읽고 Snowflake provider를 통해 변경 계획을 확인하는 흐름입니다.
 
 ## 설계한 관리 경계
