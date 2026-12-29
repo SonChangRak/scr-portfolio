@@ -5,7 +5,7 @@
 AWS·Kubernetes에서 Spark 실행 환경을 운영하고, 추천 API·Lambda·EKS 서비스의 배포를 자동화한 경험. 데이터 워크로드의 실행 비용과 대기 시간, 서비스의 배포 상태를 함께 다룬 사례 모음.
 
 - Email [thsckdfkr@gmail.com](mailto:thsckdfkr@gmail.com)
-- [이력서](resume/Resume.md) · [Notion 이력서](https://app.notion.com/p/4055fa85d31f801483d5cd8f6feec1b7)
+- [이력서](resume/Resume.md)
 
 ## 처음 읽는 순서
 
